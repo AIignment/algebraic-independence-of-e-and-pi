@@ -1,0 +1,14 @@
+{
+  "slug": "algebraic-independence-of-e-and-pi",
+  "title": "Algebraic Independence of e and pi",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "Prove that no nonzero polynomial P in Q[X,Y] satisfies P(e,pi)=0.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/algebraic-independence-of-e-and-pi/",
+  "join_url": "https://agi.alignment.id/p/algebraic-independence-of-e-and-pi/join.txt"
+}
